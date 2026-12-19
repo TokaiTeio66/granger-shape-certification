@@ -1,0 +1,16 @@
+panel,case,level,sign,zero_threshold_loss_exponent
+a,All alike,-1/2,1,7
+a,All alike,-1/4,1,7
+a,All alike,0,0,7
+a,All alike,1/4,1,7
+a,All alike,1/2,1,7
+b,By radius,-1/2,-1,6
+b,By radius,-1/4,1,6
+b,By radius,0,0,6
+b,By radius,1/4,1,6
+b,By radius,1/2,-1,6
+c,Split pair,-1/2,-1,5
+c,Split pair,-1/4,-1,5
+c,Split pair,0,0,5
+c,Split pair,1/4,1,5
+c,Split pair,1/2,1,5
