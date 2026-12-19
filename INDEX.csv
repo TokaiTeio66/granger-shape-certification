@@ -1,0 +1,30 @@
+paper_item,pages,programs,inputs_or_source,outputs,meaning
+Figure 1,2,code/order_figure.py,inputs/order-signs.csv,paper/orders.pdf,Signed changes at five sustained levels
+Figure 2a,6,code/pair_figure.py,inputs/cost-curves.csv,paper/paircost.pdf,Three budget exponents
+Figure 2b-c,6,code/isolation.py code/pair_figure.py,code/divergence.csv,paper/paircost.pdf,52 ramp and pool-specific entries and 26 additional zero controls
+Figure 3,41,code/fold_figure.py code/refine.py,inputs/fold-knots.csv,paper/folds.pdf,Piecewise linear profiles and crossing directions
+Figure 4,71,code/experiment.py code/figure.py code/modulus.py code/verify.py,inputs/lattice.csv inputs/lattice-jobs.csv,paper/contrasts.pdf code/enclosures.csv results/lattice-vectors.jsonl,"171 optimization intervals, with 92 displayed coordinates across three panels"
+Table 1,5,code/rates.py,paper/applications.tex,tables/table-1.csv results/numbers.json,Analytic powers and the logarithmic correction
+Table 2,7,code/comparison_graph.py code/prediction.py code/order_figure.py,inputs/order-signs.csv,tables/table-2.csv results/numbers.json,Analytic exponents for the signed star
+Table 3,12,,paper/main.tex,tables/table-3.csv,Proof guide with symbolic page references
+Table 4,69,code/sites.py code/test_sites.py,paper/verification.tex,tables/table-4.csv results/config.json,Analytic requirements for the binary proxy
+Table 5,69,code/sites.py code/test_sites.py,paper/verification.tex,tables/table-5.csv results/console/sites.txt,Pairs of models and proxy slopes
+Table 6,70,code/experiment.py,inputs/lattice-jobs.csv,tables/table-6.csv,Source contrasts in query order
+Table 7,74,code/faces.py code/test_faces.py,inputs/four-rows.csv,tables/table-7.csv results/face-weights.csv,Four signals at margin 1/16
+Table 8,76,code/power.py code/test_power.py,inputs/power-pools.csv inputs/power-counts.csv,tables/table-8.csv code/power.csv results/correlation.csv,18 design rows from quadrature and an independent integration
+Risk definitions,2,,paper/intro.tex,tables/table-risk-definitions.csv,Mathematical array
+Saturated history bounds,42,,paper/proof_direction.tex,tables/table-history-bounds.csv,Summary of rate regimes
+Closed nulls and purchases,"2-3,12,13-21,72-74",code/design.py code/allocation.py code/population.py code/faces.py code/test_allocation.py code/test_population.py code/test_faces.py,inputs/allocation.csv inputs/known-law.csv,results/console/allocation.txt results/console/population.txt results/console/faces.txt,Theorem 1 and worked finite designs
+First score gap and contrasts,"3-6,21-41",code/rates.py code/activity.py code/calibration.py code/transport.py code/test_activity.py code/test_checks.py,code/rates.py,results/console/rates.txt results/console/activity.txt results/console/calibration.txt,Theorems 2-3 and example diagnostics
+Saturated faces and slopes,"6,38-49,73-75",code/boundary.py code/test_boundary.py code/refine.py code/test_refine.py,paper/proof_direction.tex,results/test-runs.csv results/crossings.csv results/console/boundary.txt results/console/refine.txt,"Theorem 4, local feasibility and folded scores"
+Finite sets and loss orders,"1,7-8,51-55",code/prediction.py code/test_finite_shapes.py code/test_prediction.py,inputs/test-grids.csv,results/finite_shapes.csv inputs/test-grids.csv results/console/prediction.txt,Distinct evenly spaced and nonuniform finite-set checks
+History dependence,"6-7,49-60,75",code/lag_paths.py code/prediction.py code/test_lag_paths.py code/test_prediction.py,code/lag_paths.py,results/direct-lp.csv results/console/lag_paths.txt,"Theorems 5-6, comparison to direct linear programs"
+Shape systems and cycles,"5,7,27-32,73",code/shapes.py code/shape_margin.py code/comparison_graph.py code/test_comparison_graph.py code/test_shape_margin.py,paper/verification.tex,results/enumeration.csv results/console/comparison_graph.txt results/console/shape_margin.txt results/console/shapes.txt,"Closed and strict systems, turns and cycles"
+Growing grids,"8,60-63,75",code/feedback.py code/test_feedback.py,inputs/feedback.csv,results/enumeration.csv results/console/feedback.txt,"Theorem 7, 37380 combinations and one deterministic 17-site example"
+Target dynamics,"63-68,74-75",code/target.py code/test_target.py,inputs/target-path.csv,results/target-root-trace.csv results/face-weights.csv results/console/target.txt,Signed trajectories and outward rounding
+Binary proxy,"6,69-70",code/sites.py code/test_sites.py,results/config.json,results/numbers.json results/console/sites.txt,Conservative analytic bound and tighter computation
+Rational certificates,70-71,code/experiment.py code/verify.py,code/enclosures.csv results/lattice-vectors.jsonl,results/lattice-check.json,Check archived endpoints with checks/lattice.py
+Matched steps,75,code/bridge.py code/bridge_example.py code/bridge_bounds.py code/matching.py code/local_step.py code/test_bridge.py code/test_local_step.py,inputs/local-step.csv inputs/bridge-purchases.csv code/BRIDGE.md,results/bridge-means.csv results/console/bridge_example.txt results/console/local_step.txt,Constructed equal-mean archive and pilot comparison
+Simulation cross-check,"9,76",code/power.py,checks/verify_numbers.py code/power.csv,results/simulation.csv results/trial_flags.npy results/numbers.json,Independent Monte Carlo cross-check only
+Figure positions,"2,6,41,71",,checks/plot.py,results/plot-check.json,Optional check on the separate submitted PDF
+All unit tests,68-76,,code/requirements.txt,results/tests/unittest.txt results/test-runs.csv,Full test log and selected test instrumentation

@@ -1,0 +1,2 @@
+# Preserve the bytes of all checked inputs, including mixed line endings.
+* -text
