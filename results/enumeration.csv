@@ -1,0 +1,4 @@
+module,test,event,count,comparisons_checked,errors,failures
+test_shape_margin,test_turn_failures_including_ties,assertNotEqual events,39050,39050,0,0
+test_feedback,test_all_small_tables_and_signs,assertEqual,37380,1,0,0
+test_comparison_graph,test_all_small_dags_and_cyclic_connector_witness,assertEqual,568,1,0,0

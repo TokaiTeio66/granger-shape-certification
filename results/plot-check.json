@@ -1,0 +1,136 @@
+{
+  "pdf_sha256": "ea7350fb689a6d49b9de09ebf5684ee27e8f69536a64f516915a38f9da18923d",
+  "pymupdf": "2.2",
+  "lines": "Plotted coordinates versus functions and rational interval midpoints. Accuracy refers only to graphics in PDF space.",
+  "plot_coordinates_compared": 201,
+  "maximum_absolute_axis_deviation_pdf_points": 4.619633386937494e-05,
+  "tolerance_pdf_points": 0.0005,
+  "page_path_object_series_count": [
+    [
+      2,
+      3,
+      "signed endpoints",
+      5
+    ],
+    [
+      2,
+      15,
+      "signed endpoints",
+      5
+    ],
+    [
+      2,
+      27,
+      "signed endpoints",
+      5
+    ],
+    [
+      6,
+      17,
+      "budget exponents",
+      3
+    ],
+    [
+      6,
+      18,
+      "budget exponents",
+      3
+    ],
+    [
+      6,
+      19,
+      "budget exponents",
+      3
+    ],
+    [
+      6,
+      42,
+      "1/7 ramp",
+      13
+    ],
+    [
+      6,
+      56,
+      "1/7 isolated",
+      13
+    ],
+    [
+      6,
+      90,
+      "2/15 ramp",
+      13
+    ],
+    [
+      6,
+      104,
+      "2/15 isolated",
+      13
+    ],
+    [
+      41,
+      17,
+      "piecewise linear knots",
+      7
+    ],
+    [
+      41,
+      17,
+      "crossings and directions",
+      1
+    ],
+    [
+      41,
+      36,
+      "piecewise linear knots",
+      7
+    ],
+    [
+      41,
+      36,
+      "crossings and directions",
+      3
+    ],
+    [
+      71,
+      15,
+      "arm tau=1 width=0.125",
+      8
+    ],
+    [
+      71,
+      24,
+      "arm tau=0 width=0.125",
+      8
+    ],
+    [
+      71,
+      33,
+      "endpoint tau=1 width=0.125",
+      8
+    ],
+    [
+      71,
+      56,
+      "partial tau=1 width=0.125",
+      17
+    ],
+    [
+      71,
+      66,
+      "partial tau=0 width=0.125",
+      17
+    ],
+    [
+      71,
+      90,
+      "partial tau=1 width=0",
+      17
+    ],
+    [
+      71,
+      100,
+      "partial tau=1 width=0.125",
+      17
+    ]
+  ]
+}

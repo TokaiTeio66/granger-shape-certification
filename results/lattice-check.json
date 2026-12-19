@@ -1,0 +1,12 @@
+{
+  "scope": "Lattice in Appendix D.2 only. Integer/rational tests at both archived endpoints, without relying on solver optimality.",
+  "input_sha256": "79177acd020fbf60fc2a8417429792867d417844b7431ba8791dd39ab4d4c7b8",
+  "raw_vector_sha256": "72308e1401e00e5183501f9fa253a5d497dfa9d7e20c3f171394a96aafa1c960",
+  "intervals": 171,
+  "all_primal_witnesses_feasible": true,
+  "all_dual_masks_and_transport_plans_feasible": true,
+  "largest_width": "5116319444843/27777777808000000000000",
+  "source_pair_inequalities": 554040,
+  "min_relative_signal_slack": "0",
+  "min_squared_upper_slack": "0"
+}
