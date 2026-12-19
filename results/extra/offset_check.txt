@@ -1,0 +1,6 @@
+int False (False, False) [1.0, 1.0]
+Fraction False (False, False) [1.0, 1.0]
+int64 False (False, False) [1.0, 1.0]
+int False 1.0
+Fraction False 1.0
+int64 False 1.0

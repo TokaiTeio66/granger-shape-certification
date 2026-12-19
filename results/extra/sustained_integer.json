@@ -1,0 +1,72 @@
+{
+  "input_sha256": "dc3ee96034dcc645c3030380299e4a683e4b601de288465ed94fd79971e24cbc",
+  "parameter_values": {
+    "a": "1/8",
+    "c": "1/65536",
+    "c0": "1/16",
+    "Rstar": "1/48",
+    "L": 1
+  },
+  "ramp": "C2 endpoint-flat quintic on [1/8,3/8]",
+  "denominator": 5566277615616,
+  "lattice_96": [
+    -96,
+    -88,
+    -80,
+    -72,
+    -64,
+    -56,
+    -48,
+    -40,
+    -32,
+    -24,
+    -16,
+    -8,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96
+  ],
+  "vertices": 50653,
+  "first_vertex_representatives": 4627,
+  "checks_per_function": 234371431,
+  "functions_checked": 2,
+  "unordered_pairs_covered_by_symmetry": 1282837878,
+  "off_diagonal_equalities_in_reduced_check": [
+    0,
+    0
+  ],
+  "positive_D_min_margin": [
+    "1/221184",
+    "1/221184"
+  ],
+  "negative_control": {
+    "points": [
+      "1/4",
+      "1/3"
+    ],
+    "B_slope_excess_in_increment": "1/65536"
+  },
+  "scope": "Finite-grid verification of explicit functions for A, plus a falsification under B. Separate analytical argument for the continuum."
+}

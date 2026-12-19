@@ -1,0 +1,1 @@
+{"source_signs": [1, -1, 1, -1, 0], "code_signs": [0, 0, 0, 0, 0], "width": "1/32", "signed_weights": null}

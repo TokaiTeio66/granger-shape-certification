@@ -1,0 +1,195 @@
+{
+  "check": "finite identities only",
+  "source_sha256": "321ce5cc4062756afa2e82af985275ce266159c5fd03d1dd059a40caaa21b765",
+  "geometry_runs": [
+    {
+      "d": 3,
+      "b": 4,
+      "negative": true,
+      "n": 729,
+      "integer_scale": 48,
+      "counts": [
+        {
+          "s_lattice": 0,
+          "required_anchors": 33,
+          "inverse_pairs": 97760,
+          "all_pairs": 531441
+        },
+        {
+          "s_lattice": 1,
+          "required_anchors": 195,
+          "inverse_pairs": 0,
+          "all_pairs": 531441
+        },
+        {
+          "s_lattice": 2,
+          "required_anchors": 429,
+          "inverse_pairs": 0,
+          "all_pairs": 531441
+        },
+        {
+          "s_lattice": 3,
+          "required_anchors": 639,
+          "inverse_pairs": 0,
+          "all_pairs": 531441
+        },
+        {
+          "s_lattice": 4,
+          "required_anchors": 729,
+          "inverse_pairs": 0,
+          "all_pairs": 531441
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "b": 9,
+      "negative": false,
+      "n": 1000,
+      "integer_scale": 22680,
+      "counts": [
+        {
+          "s_lattice": 0,
+          "required_anchors": 10,
+          "inverse_pairs": 241351,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 1,
+          "required_anchors": 64,
+          "inverse_pairs": 35402,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 2,
+          "required_anchors": 160,
+          "inverse_pairs": 114,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 3,
+          "required_anchors": 286,
+          "inverse_pairs": 0,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 4,
+          "required_anchors": 430,
+          "inverse_pairs": 0,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 5,
+          "required_anchors": 580,
+          "inverse_pairs": 0,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 6,
+          "required_anchors": 724,
+          "inverse_pairs": 0,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 7,
+          "required_anchors": 850,
+          "inverse_pairs": 0,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 8,
+          "required_anchors": 946,
+          "inverse_pairs": 0,
+          "all_pairs": 1000000
+        },
+        {
+          "s_lattice": 9,
+          "required_anchors": 1000,
+          "inverse_pairs": 0,
+          "all_pairs": 1000000
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "b": 4,
+      "negative": false,
+      "n": 625,
+      "integer_scale": 48,
+      "counts": [
+        {
+          "s_lattice": 0,
+          "required_anchors": 5,
+          "inverse_pairs": 62809,
+          "all_pairs": 390625
+        },
+        {
+          "s_lattice": 1,
+          "required_anchors": 61,
+          "inverse_pairs": 0,
+          "all_pairs": 390625
+        },
+        {
+          "s_lattice": 2,
+          "required_anchors": 211,
+          "inverse_pairs": 0,
+          "all_pairs": 390625
+        },
+        {
+          "s_lattice": 3,
+          "required_anchors": 431,
+          "inverse_pairs": 0,
+          "all_pairs": 390625
+        },
+        {
+          "s_lattice": 4,
+          "required_anchors": 625,
+          "inverse_pairs": 0,
+          "all_pairs": 390625
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "b": 3,
+      "negative": false,
+      "n": 1024,
+      "integer_scale": 18,
+      "counts": [
+        {
+          "s_lattice": 0,
+          "required_anchors": 4,
+          "inverse_pairs": 123890,
+          "all_pairs": 1048576
+        },
+        {
+          "s_lattice": 1,
+          "required_anchors": 94,
+          "inverse_pairs": 0,
+          "all_pairs": 1048576
+        },
+        {
+          "s_lattice": 2,
+          "required_anchors": 454,
+          "inverse_pairs": 0,
+          "all_pairs": 1048576
+        },
+        {
+          "s_lattice": 3,
+          "required_anchors": 1024,
+          "inverse_pairs": 0,
+          "all_pairs": 1048576
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "graph_cases": 24,
+    "source_pairs": 18804634,
+    "saturation_checks": 9984,
+    "inverse_checks": 561326,
+    "section_checks": 24496,
+    "exact_ranks": 65,
+    "exponent_cases": 5100
+  }
+}

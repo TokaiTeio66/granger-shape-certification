@@ -1,0 +1,1 @@
+{'cases': 27216, 'feasible': 6552, 'infeasible': 20664, 'failed_including_a_tight_opposite_pair': 6528}
