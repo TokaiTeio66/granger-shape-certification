@@ -1,0 +1,4 @@
+size_power,proxy_law,histories,errors_lower_bound
+"\Tavg$ or $\Tpool$, average power",Known,N_0,"Gaussian, all $d\ge3"
+"\Tavg$ or $\Tpool$, average power","Unknown, \eqref{eq:tilt}",N^\circ_\kappa,"Uncorrelated, all $d\ge3"
+"Conditional size, common pools",Even known,N_*,"Gaussian, all $d\ge3"

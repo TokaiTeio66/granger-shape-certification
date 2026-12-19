@@ -1,0 +1,6 @@
+lags,delta,labels,average_size,per_pool_size
+1,\rho,\rho^{-4},\rho^{-4},\rho^{-4}
+2,\rho,\rho^{-4},\rho^{-4}\ell,\rho^{-4}\ell
+3,\rho,\rho^{-4},\rho^{-5},\rho^{-5}
+3,\rho^2,\rho^{-6},\rho^{-7},\rho^{-15/2}
+4,\rho^2,\rho^{-6},\rho^{-8},\rho^{-9}

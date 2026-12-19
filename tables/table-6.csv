@@ -1,0 +1,6 @@
+contrast,at_minus_half,at_minus_quarter,at_zero,at_quarter,at_half
+Endpoint difference,0,-1,0,1,0
+Right arm,0,0,-1,1,0
+Outer difference,0,0,0,-1,1
+Half the centered second difference,0,1/2,-1,1/2,0
+Difference of asymmetries,1,-1,0,1,-1

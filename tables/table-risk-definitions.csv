@@ -1,0 +1,5 @@
+rule,size,power
+\text{Average }(\Tavg),\E R(D),\E P_\theta(D)
+\text{Conditional }(\Tpool),R(D)\ \forall D,\E P_\theta(D)
+\text{Common pools},R(D)\ \forall D,"\inf_\theta P_\theta(D),\ D\in S"
+\text{Fixed pool},R(D),P_\theta(D)

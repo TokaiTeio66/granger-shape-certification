@@ -1,0 +1,4 @@
+claim,average_size_average_power,conditional_size_average_power,conditional_size_uniform_power
+Ordinary U on either triple,N,J_N,J_N
+Departure on the diagonal,N,J_N,J_N
+Departure on the axis,N,N,J_N

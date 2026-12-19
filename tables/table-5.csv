@@ -1,0 +1,4 @@
+claim,diagonal_endpoints,axis_endpoints,site_i,proxy_slope
+Ordinary U,"(\rho,0)","(\rho,0)","(\rho/2,\rho(1/2-z_i))","(0,\rho)"
+Diagonal departure,"(r-\rho,r)","(u-\rho,u)","(u-\rho,u-\rho+\rho z_i)","(0,-\rho)"
+Axis departure,"(r-\rho,r)","(r-\rho,r)","(u-\rho z_i,u)","(\rho,0)"
