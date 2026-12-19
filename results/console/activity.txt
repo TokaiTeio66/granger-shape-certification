@@ -1,0 +1,3 @@
+U closure True active gaps [(0, 1)]
+endpoint closure True active gaps []
+saturated boundary obstruction (Fraction(1, 2), Fraction(-1, 2))

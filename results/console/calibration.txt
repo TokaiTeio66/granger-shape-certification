@@ -1,0 +1,2 @@
+signed weights (Fraction(1, 4), Fraction(-1, 4), Fraction(1, 4), Fraction(-1, 4))
+absolute sum 1

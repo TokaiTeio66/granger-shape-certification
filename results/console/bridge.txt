@@ -1,0 +1,3 @@
+('matched', 'two columns', 'two columns') pairs per step [8, 8] purchases 13 estimate 0.6875
+('matched', 'one column', 'one column') pairs per step [8, 8] purchases 12 estimate -6.14453125
+('matched', 'common law', 'common law') pairs per step [8, 8] purchases 12 estimate -6.14453125

@@ -1,0 +1,3 @@
+faces 3 purchases 4 positive slack True
+faces 9 sign 1 U True peak False
+faces 9 sign -1 U False peak True

@@ -1,0 +1,6 @@
+tau 1/4 joint 9/256 largest 5/64 normalized 9/8
+tau 1/16 joint 49/65536 largest 33/4096 normalized 49/64
+tau 1/64 joint 321/16777216 largest 257/262144 normalized 321/512
+tau 1/256 joint 2305/4294967296 largest 2049/16777216 normalized 2305/4096
+valley margin 5/64 programs 15
+peak margin 5/64 programs 15

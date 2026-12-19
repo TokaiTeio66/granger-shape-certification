@@ -1,0 +1,5 @@
+N 8192 purchases 4993
+estimates (1.000122, 1.0)
+simultaneous radii (0.539379, 0.539379)
+U True
+inverted U False

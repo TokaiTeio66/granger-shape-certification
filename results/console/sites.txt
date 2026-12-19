@@ -1,0 +1,10 @@
+Histories 512 maximum purchases 163
+shortage 1.979994021322885e-07
+variance 0.0016959232354314072
+size 0.0979118267761994
+average_power 0.9761674209721813
+pool_power_at_witness 0.10097465515136719
+departure_average_size 0.09203925231746535
+axis_conditional_size 0.0070066173608407945
+departure_average_power 0.9829299868148481
+no_conflict_probability_lower 0.9990253448486328

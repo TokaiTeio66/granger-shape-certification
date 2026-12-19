@@ -1,0 +1,12 @@
+number of contrasts 4 rank 2
+maximum direction leverage 2.000163
+one-round indices (60, 79, 81, 82, 100, 101)
+one-round estimates [0.406793, 0.406793, 0.0, 0.406793]
+simultaneous allowances [1.595313, 1.595313, 1.27464, 1.46248]
+positive claims with generic bound (False, False, False, False)
+common-proxy indices (60, 81, 100)
+simultaneous sign 1 U True inverted U False
+simultaneous sign -1 U False inverted U True
+0.17 prespecified U (Cantelli) True
+0.17 simultaneous U False
+Do not pool discoveries from separate procedures at one nominal size.

@@ -1,0 +1,7 @@
+distinct paid indices (0, 1, 2, 3, 5, 6)
+sign 1 coefficient 0.332183 radius 0.097038
+U True
+peak False
+sign -1 coefficient 0.332183 radius 0.097038
+U False
+peak True

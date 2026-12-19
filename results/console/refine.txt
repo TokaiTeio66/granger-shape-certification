@@ -1,0 +1,2 @@
+score A refined sites 13 active [True, False] margins 1/6 0
+score B refined sites 7 active [False] margins 0

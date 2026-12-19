@@ -1,0 +1,3 @@
+sign 1 unknown valley True unknown peak False
+sign -1 unknown valley False unknown peak True
+sign 0 unknown valley False unknown peak False

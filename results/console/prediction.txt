@@ -1,0 +1,17 @@
+radius U power of rho 7
+radius continued rise power of rho 6
+radius strict increase power of rho 5
+sustained best margin after dropping first coordinate 1/4
+sustained ac-part delay 0 rho^7 log(e/rho)^0
+sustained ac-part delay 1 rho^7 log(e/rho)^0
+sustained ac-part delay 2 rho^7 log(e/rho)^0
+sustained singular delay 0 infimum zero
+sustained singular delay 1 infimum zero
+sustained singular delay 2 rho^7 log(e/rho)^0
+latest best margin after dropping first coordinate 0
+latest ac-part delay 0 rho^7 log(e/rho)^0
+latest ac-part delay 1 rho^7 log(e/rho)^0
+latest ac-part delay 2 rho^7 log(e/rho)^0
+latest singular delay 0 rho^8 log(e/rho)^0
+latest singular delay 1 rho^7 log(e/rho)^-1
+latest singular delay 2 rho^7 log(e/rho)^0

@@ -1,0 +1,3 @@
+radius left/right (Fraction(0, 1), Fraction(1, 1)) (Fraction(0, 1), Fraction(1, 1)) largest second difference 2
+common left/right (Fraction(1, 1), Fraction(1, 1)) (Fraction(1, 1), Fraction(1, 1)) largest second difference 2
+linked endpoint difference (Fraction(0, 1), Fraction(0, 1))

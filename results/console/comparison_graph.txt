@@ -1,0 +1,21 @@
+order ((0, 2), (2, 1)) cap 1/64 cycle ((0, 2), (2, 1)) P 1/64 Omega 1/64
+order ((0, 2), (1, 2)) cap 31/32 cycle ((1, 2),) P 1/8 Omega 1/8
+unequal targets Targets(paths=((0, 1, Fraction(1, 1)), (0, 2, Fraction(2, 1)), (1, 2, Fraction(1, 1))), largest=Fraction(1, 1), zero_cycle=Fraction(1, 1), equal_cycle=Fraction(0, 1))
+sites 3 same loss exponent 7
+sites 3 levels loss exponent 7
+sites 3 split loss exponent 5
+sites 5 same loss exponent 7
+sites 5 levels loss exponent 6
+sites 5 split loss exponent 5
+sites 9 same loss exponent 7
+sites 9 levels loss exponent 6
+sites 9 split loss exponent 5
+sites 17 same loss exponent 7
+sites 17 levels loss exponent 6
+sites 17 split loss exponent 5
+sites 33 same loss exponent 7
+sites 33 levels loss exponent 6
+sites 33 split loss exponent 5
+sites 65 same loss exponent 7
+sites 65 levels loss exponent 6
+sites 65 split loss exponent 5

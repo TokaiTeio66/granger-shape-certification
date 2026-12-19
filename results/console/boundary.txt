@@ -1,0 +1,6 @@
+offset 0 scale 0 target 0 interval 0 0 cuts 0
+offset 0 scale 1/32 target 1/16 interval 16777216/268435459 1/16 cuts 58
+offset 1/16 scale 0 target 1/16 interval 1/16 1/16 cuts 0
+offset 1/16 scale 1/32 target 1/8 interval 134217728/1073741829 1/8 cuts 61
+epsilon 1/16 target 1/64 width 9.094947017199887e-13
+epsilon 1/4096 target 1/16384 width 9.094946882204013e-13
