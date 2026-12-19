@@ -1,0 +1,33 @@
+% Reference excerpts for numerical checks. Original line numbers are given below.
+% Line 49
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}ccccc@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Histories}\\
+\cmidrule(l){4-5}
+Lags & $\delta$ & Labels & Average size & Per-pool size\\
+\midrule
+1 & $\rho$ & $\rho^{-4}$ & $\rho^{-4}$ & $\rho^{-4}$\\
+2 & $\rho$ & $\rho^{-4}$ & $\rho^{-4}\ell$ & $\rho^{-4}\ell$\\
+3 & $\rho$ & $\rho^{-4}$ & $\rho^{-5}$ & $\rho^{-5}$\\
+\addlinespace[2pt]
+3 & $\rho^2$ & $\rho^{-6}$ & $\rho^{-7}$ & $\rho^{-15/2}$\\
+4 & $\rho^2$ & $\rho^{-6}$ & $\rho^{-8}$ & $\rho^{-9}$\\
+\bottomrule
+\end{tabular*}
+
+% Line 105
+At $d=3$, $\delta=\rho^5$ under $\Tpool$ with known law, the axis needs $\rho^{-13}$ histories and the diagonal $\rho^{-15}$. Common-pool power raises the axis cost to $\rho^{-14}$. See Appendix~\ref{app:moving} for moving queries.
+
+% Line 108
+The binary design in Appendix~\ref{app:sites} falls outside Section~\ref{sec:rates} ($d=25$, $L=G=1$, $N=512$, $\sigma=1/128$, $\rho=1/2$). Require size at most $0.10$ on every pool. For departure from the steepest U, an axis test achieves average power above $0.982$ with at most 163 labels. Move the queries to the diagonal under the same law. At one fixed alternative, every valid test has average power below $0.101$ even with all 512 labels.
+
+% Line 163
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcc@{}}
+\toprule
+Signs relative to zero & $\eta=0$ & Fixed $\eta>0$\\
+\midrule
+(a) All alike & $\rho^7$ & $\rho^4$\\
+(b) Vary by radius only & $\rho^6$ & $\rho^4$\\
+(c) Split some pair & $\rho^5$ & $1$\\
+\bottomrule
+\end{tabular*}

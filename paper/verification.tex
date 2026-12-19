@@ -1,0 +1,50 @@
+% Reference excerpts for numerical checks. Original line numbers are given below.
+% Line 51
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Average power} & Uniform power\\
+\cmidrule(lr){2-3}\cmidrule(l){4-4}
+Claim & Average size & Conditional size & Conditional size\\
+\midrule
+Ordinary U on either triple & $N$ & $J_N$ & $J_N$\\
+Departure on the diagonal & $N$ & $J_N$ & $J_N$\\
+Departure on the axis & $N$ & $N$ & $J_N$\\
+\bottomrule
+\end{tabular*}
+
+% Line 76
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Claim & Diagonal endpoints & Axis endpoints & Site $i$ & Proxy slope\\
+\midrule
+Ordinary U & $(\rho,0)$ & $(\rho,0)$ & $(\rho/2,\rho(1/2-z_i))$ & $(0,\rho)$\\
+Diagonal departure & $(r-\rho,r)$ & $(u-\rho,u)$ & $(u-\rho,u-\rho+\rho z_i)$ & $(0,-\rho)$\\
+Axis departure & $(r-\rho,r)$ & $(r-\rho,r)$ & $(u-\rho z_i,u)$ & $(\rho,0)$\\
+\bottomrule
+\end{tabular*}
+
+% Line 120
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Contrast & $s=-1/2$ & $-1/4$ & $0$ & $1/4$ & $1/2$\\
+\midrule
+Endpoint difference & $0$ & $-1$ & $0$ & $1$ & $0$\\
+Right arm & $0$ & $0$ & $-1$ & $1$ & $0$\\
+Outer difference & $0$ & $0$ & $0$ & $-1$ & $1$\\
+Half the centered second difference & $0$ & $1/2$ & $-1$ & $1/2$ & $0$\\
+Difference of asymmetries & $1$ & $-1$ & $0$ & $1$ & $-1$\\
+\bottomrule
+\end{tabular*}
+
+% Line 132
+At $b=16$ add $(0,-1,-\lambda,1+\lambda,0)$ at $\lambda=i/16$, $i=0,\ldots,16$. The $3(8\cdot5+17)=171$ evaluations include three repeated endpoints. The two arms agree by reflection. At $b=2$ either noisy design gives arm modulus $\sqrt2\sigma$. Use one common-proxy pair for the upper bound. For equality assign $\pm\sigma/\sqrt2$ to its two sources and zero to the rest, with zero proxy term. At $b=16$ the endpoint modulus is $0.03125$ throughout. The arm moduli are $0.03911$ (noisy radius), $0.03494$ (noisy return) and $0.25000$ (exact radius).
+
+% Line 229
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Values & Row 1 & Row 2 & Row 3 & Row 4\\
+\midrule
+$R$ & $(0,h,h,h)$ & $(0,0,0,h)$ & $(0,h,h,h)$ & $(0,0,0,h)$\\
+$g$ & $(-h,-h)$ & $(0,-h)$ & $(0,-h)$ & $(0,0)$\\
+\bottomrule
+\end{tabular*}
